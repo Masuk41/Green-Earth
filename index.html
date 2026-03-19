@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Green-Earth</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <header class="bg-green-700 text-white">
+    <div
+      class="container mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3"
+    >
+      <div class="text-2xl font-bold">
+        <a href="/" class="hover:text-green-200">Green Earth</a>
+      </div>
+      <div id="items">
+        <nav>
+          <ul
+            class="flex flex-wrap space-x-4 md:space-x-6 text-sm md:text-base"
+          >
+            <li><a href="http://" class="hover:text-green-200">About</a></li>
+            <li><a href="http://" class="hover:text-green-200">Gallery</a></li>
+            <li>
+              <a href="http://" class="hover:text-green-200">Plant a Tree</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="btn-header">
+        <button
+          class="bg-yellow-400 text-green-900 px-4 py-2 rounded-xl font-semibold hover:bg-yellow-300 text-sm md:text-base"
+        >
+          Plant a Tree
+        </button>
+      </div>
+    </div>
+  </header>
+  <body>
+    <!-- hero section -->
+    <section class="bg-green-200">
+      <div class="flex flex-col md:flex-row items-center">
+        <div class="w-full md:w-40 lg:w-130 hidden md:block">
+          <img src="/assets/hero-leaf1.png" alt="" class="w-full" />
+        </div>
+        <div class="px-6 md:px-12 py-12 md:py-12 text-center m-auto">
+          <p class="font-bold text-3xl md:text-5xl">
+            Plant a Tree, Grow a Future
+          </p>
+          <p class="text-mid mt-3 text-sm md:text-base" style="font-size: 12px">
+            Join our mission to plant 1 million trees and make the Earth greener
+            for future <br class="hidden md:block" />
+            <span class="">generations</span>
+          </p>
+          <div class="py-6">
+            <button
+              class="bg-yellow-400 px-4 py-2 rounded-2xl font-semibold hover:bg-yellow-300"
+            >
+              Get involved
+            </button>
+          </div>
+        </div>
+        <div class="w-full md:w-40 lg:w-130 hidden md:block">
+          <img src="/assets/hero-leaf2.png" alt="" class="w-full" />
+        </div>
+      </div>
+    </section>
+
+    <!-- body -->
+    <div class="bg-green-50 flex gap-0 min-h-screen">
+      <!-- Right aside -->
+      <aside class="w-44 shrink-0 bg-white border-r border-green-50 py-4">
+        <h3 class="text-xl font-bold px-4 mb-3">Categories</h3>
+        <ul id="category">
+          <li class="">
+            <button class="w-full text-left px-4 py-2 hover:bg-green-50">
+              All Trees
+            </button>
+          </li>
+          <li class="">
+            <button class="w-full text-left px-4 py-2 hover:bg-green-50">
+              Fruits Trees
+            </button>
+          </li>
+        </ul>
+      </aside>
+      <!-- main -->
+      <main class="bg-green-50">
+        <h2 class="font-semibold text-3xl text-center py-4">
+          Choose Your Trees
+        </h2>
+        <!-- All choose trees--------------- -->
+        <div
+          id="all-plants"
+          class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-4"
+        ></div>
+      </main>
+      <!-- left aside -->
+
+      <aside class="w-44 shrink-0 bg-white border-r border-green-50 py-4">
+        <h3 class="text-xl font-bold px-4 mb-3">Your Cart</h3>
+        <ul id="cart"></ul>
+        <p id="totalCost"></p>
+      </aside>
+    </div>
+    <!-- About the campaign -->
+    <section class="bg-green-50 px-4 py-8">
+      <h1 class="text-3xl font-semibold text-center mb-6">
+        About the campaign
+      </h1>
+      <div class="flex flex-col md:flex-row items-center gap-6">
+        <div class="w-full md:w-1/2">
+          <img src="/assets/about.png" alt="" class="w-full rounded" />
+        </div>
+        <div class="w-full md:w-1/2 py-4 md:py-10">
+          <p class="mb-4 text-sm md:text-base">
+            Green Earth is a global tree plantation initiative dedicated to
+            fighting climate change. Since our start, we've planted over 500,000
+            trees worldwide. By joining our campaign, you help restore forests,
+            create habitats for wildlife, and combat global warming.
+          </p>
+          <ul class="list-disc list-inside space-y-1 text-sm md:text-base">
+            <li>Restoration of natural habitats</li>
+            <li>Improvement of air quality</li>
+            <li>Support for local communities</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- our impact -->
+    <section class="bg-green-200 py-12 px-4">
+      <div
+        class="flex flex-col sm:flex-row justify-center sm:justify-between gap-4 text-center max-w-3xl mx-auto"
+      >
+        <div class="bg-white px-8 sm:px-18 py-3 rounded-xl flex-1">
+          <h2 class="text-2xl font-bold text-green-700">500k+</h2>
+          <p>Trees planted</p>
+        </div>
+        <div class="bg-white px-8 sm:px-18 py-3 rounded-xl flex-1">
+          <h2 class="text-xl font-bold text-green-700">120+</h2>
+          <p>Communities involved</p>
+        </div>
+        <div class="bg-white px-8 sm:px-18 py-3 rounded-xl flex-1">
+          <h2 class="text-xl font-bold text-green-700">30+</h2>
+          <p>Countries Reached</p>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="bg-green-800">
+      <section class="py-20 text-center px-4">
+        <h2 class="text-white text-3xl font-semibold mb-8">
+          Plant a Tree Today
+        </h2>
+
+        <div
+          class="max-w-xl mx-auto bg-green-700 p-6 md:p-8 rounded-lg shadow-lg"
+        >
+          <form class="space-y-4">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="w-full p-3 rounded bg-gray-200 focus:outline-none"
+            />
+
+            <input
+              type="email"
+              placeholder="Your Email Address"
+              class="w-full p-3 rounded bg-gray-200 focus:outline-none"
+            />
+
+            <select class="w-full p-3 rounded bg-gray-200 focus:outline-none">
+              <option>Number of Trees</option>
+              <option>1 Tree</option>
+              <option>2 Trees</option>
+              <option>5 Trees</option>
+              <option>10 Trees</option>
+            </select>
+
+            <button
+              class="w-full bg-yellow-400 hover:bg-yellow-500 text-green-900 font-semibold py-3 rounded-full"
+            >
+              Donate Now
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <p class="bg-green-900 text-center text-white py-4 text-sm">
+        © 2025 Green Earth. All Rights Reserved.
+      </p>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
